@@ -1,0 +1,246 @@
+{
+  "tests": 36,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "SmokeTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "OrderDefaults",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_smoke.cpp",
+          "line": 7
+        },
+        {
+          "name": "TradeDefaults",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_smoke.cpp",
+          "line": 14
+        },
+        {
+          "name": "PriceLevelConstructs",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_smoke.cpp",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "name": "OrderAddTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "AddsNonCrossingOrdersToBook",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_order_add.cpp",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "name": "MatchingTest",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "SimpleExactMatch",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 48
+        },
+        {
+          "name": "NoMatchPriceGap",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 65
+        },
+        {
+          "name": "PartialFill",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 78
+        },
+        {
+          "name": "PricePriority",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 91
+        },
+        {
+          "name": "TimePriorityFifo",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 107
+        },
+        {
+          "name": "MarketOrder",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 121
+        },
+        {
+          "name": "WalkTheBook",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 133
+        },
+        {
+          "name": "IocPartialCancellation",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 153
+        },
+        {
+          "name": "FokFullFill",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 165
+        },
+        {
+          "name": "FokRejectInsufficientLiquidity",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 178
+        },
+        {
+          "name": "ModifyOrder",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_matching.cpp",
+          "line": 189
+        }
+      ]
+    },
+    {
+      "name": "CancelTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "CancelExistingOrder",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_cancel.cpp",
+          "line": 24
+        },
+        {
+          "name": "CancelNonExistentOrder",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_cancel.cpp",
+          "line": 36
+        },
+        {
+          "name": "CancelAlreadyFilledOrder",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_cancel.cpp",
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "EdgeCasesTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "RejectsZeroQuantity",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 34
+        },
+        {
+          "name": "RejectsNegativePrice",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 42
+        },
+        {
+          "name": "IntegerPricePrecision",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 49
+        },
+        {
+          "name": "ExtremeWalkTheBook",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 59
+        },
+        {
+          "name": "RejectsDuplicateOrderId",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 73
+        },
+        {
+          "name": "MarketOrderOnEmptyBook",
+          "file": "D:\\Order_Book_Simulator\\tests\\unit\\test_edge_cases.cpp",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "name": "TradingSessionTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FullSessionMaintainsInvariants",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_trading_session.cpp",
+          "line": 34
+        },
+        {
+          "name": "MultiSymbolIndependence",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_trading_session.cpp",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "name": "InvariantsTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "HoldsAfterSequentialOperations",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_invariants.cpp",
+          "line": 20
+        },
+        {
+          "name": "AnalyticsQueriesPreserveInvariants",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_invariants.cpp",
+          "line": 36
+        },
+        {
+          "name": "VwapAndObiAfterTrades",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_invariants.cpp",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "name": "OptionalExtensionsTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ThreadPerSymbolMode",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_optional_extensions.cpp",
+          "line": 22
+        },
+        {
+          "name": "CsvLoaderReadsOrders",
+          "file": "D:\\Order_Book_Simulator\\tests\\integration\\test_optional_extensions.cpp",
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "StressTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "SustainedMixedWorkload",
+          "file": "D:\\Order_Book_Simulator\\tests\\stress\\test_stress.cpp",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "name": "BenchmarkTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "ThroughputOneMillionOrders",
+          "file": "D:\\Order_Book_Simulator\\tests\\performance\\benchmark.cpp",
+          "line": 26
+        },
+        {
+          "name": "LatencyPercentiles",
+          "file": "D:\\Order_Book_Simulator\\tests\\performance\\benchmark.cpp",
+          "line": 53
+        },
+        {
+          "name": "CancelStress",
+          "file": "D:\\Order_Book_Simulator\\tests\\performance\\benchmark.cpp",
+          "line": 81
+        },
+        {
+          "name": "CsvLoaderRoundTrip",
+          "file": "D:\\Order_Book_Simulator\\tests\\performance\\benchmark.cpp",
+          "line": 106
+        }
+      ]
+    }
+  ]
+}
